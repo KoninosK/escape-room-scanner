@@ -1,0 +1,94 @@
+
+/* GENERAL SETTINGS */
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    background-color: #101414;
+    color: #e0e0e0;
+    font-family: Arial, sans-serif;
+    min-height: 100vh;
+}
+
+
+/* START SCREEN */
+
+#start-screen {
+    width: 100%;
+    height: 100vh;
+
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+
+    text-align: center;
+    gap: 20px;
+}
+
+#start-screen h1 {
+    font-size: 48px;
+    letter-spacing: 8px;
+}
+
+#start-screen p {
+    color: #999;
+    font-size: 16px;
+}
+
+
+/* BEGIN BUTTON */
+
+#begin-button {
+    margin-top: 30px;
+    padding: 15px 50px;
+
+    background: transparent;
+    border: 2px solid #65ffb5;
+    color: #65ffb5;
+
+    font-size: 18px;
+    letter-spacing: 4px;
+
+    cursor: pointer;
+    transition: 0.3s;
+}
+
+#begin-button:hover {
+    background-color: #65ffb5;
+    color: #101414;
+}
+
+
+/* SCANNER SCREEN */
+
+#scanner-screen {
+    width: 100%;
+    min-height: 100vh;
+
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+
+    padding: 40px;
+    gap: 25px;
+}
+
+#scanner-screen h1 {
+    letter-spacing: 5px;
+}
+
+#canvas-container {
+    border: 2px solid #65ffb5;
+}
+
+
+/* HIDDEN ELEMENT */
+
+.hidden {
+    display: none !important;
+}
